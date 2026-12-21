@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+codecarbon
+scikit-learn
+numpy
+pandas
+Pillow
+matplotlib
+seaborn
+tqdm
+nltk
+jupyter
